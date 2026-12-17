@@ -1964,3 +1964,132 @@ html[dir="ltr"] .kinetic-phrase {
     padding: 22px;
   }
 }
+
+
+/* ========== Professional Experience ========== */
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.experience-card {
+  position: relative;
+  padding: 28px;
+  min-height: 330px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--panel);
+  transition: transform .3s ease, border-color .3s ease,
+              box-shadow .3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.experience-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--blue);
+  box-shadow: var(--glow);
+}
+
+.experience-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: rgba(25, 200, 255, .10);
+  color: var(--blue);
+  font-size: 22px;
+  margin-bottom: 22px;
+}
+
+.experience-type {
+  color: var(--blue);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  direction: ltr;
+  text-align: left;
+}
+
+.experience-card h3 {
+  font-size: 17px;
+  margin: 12px 0;
+  line-height: 1.8;
+}
+
+.experience-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+  margin-bottom: 18px;
+}
+
+.experience-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: auto;
+  margin-bottom: 20px;
+}
+
+.experience-tags span {
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 10px;
+  direction: ltr;
+}
+
+.experience-card > a {
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  transition: gap .2s ease;
+}
+
+.experience-card > a:hover {
+  gap: 14px;
+}
+
+.experience-note {
+  margin-top: 22px;
+  padding: 15px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--muted);
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.experience-note i {
+  color: var(--blue);
+}
+
+@media (max-width: 900px) {
+  .experience-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .experience-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-card {
+    min-height: auto;
+    padding: 22px;
+  }
+}
